@@ -63,26 +63,29 @@ pnpm dev
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose |
-|-----------|---------|
-| Next.js 14+ | App framework (App Router) |
-| TypeScript | Type safety |
-| NextAuth.js | GitHub OAuth authentication |
-| Octokit | GitHub API client |
-| Tailwind CSS | Styling |
-| Vercel | Deployment |
+| Technology   | Purpose                     |
+| ------------ | --------------------------- |
+| Next.js 14+  | App framework (App Router)  |
+| TypeScript   | Type safety                 |
+| NextAuth.js  | GitHub OAuth authentication |
+| Octokit      | GitHub API client           |
+| Tailwind CSS | Styling                     |
+| Vercel       | Deployment                  |
 
 ---
 
 ## 📸 Screenshots
 
 ### Landing Page
+
 User chỉ cần click "Connect with GitHub"
 
-### Dashboard  
+### Dashboard
+
 Chọn số commits và generate
 
 ### Success
+
 Tự động redirect đến repo với commits mới
 
 ---
@@ -155,6 +158,7 @@ Mở: http://localhost:3000
 **📖 Xem hướng dẫn chi tiết:** [DEPLOY.md](DEPLOY.md)
 
 **Tóm tắt:**
+
 1. Push code lên GitHub
 2. Import vào Vercel
 3. Set environment variables
@@ -177,6 +181,7 @@ graph LR
 ```
 
 **Flow chi tiết:**
+
 1. User OAuth với GitHub → App nhận access token
 2. App tạo hoặc dùng repo public có sẵn
 3. Tạo các file markdown có nội dung (`daily-notes/day-X.md`)
@@ -188,13 +193,13 @@ graph LR
 
 ## 🐛 Troubleshooting
 
-| Lỗi | Giải pháp |
-|-----|-----------|
-| "Configuration required" | Chưa set environment variables |
-| "Callback URL mismatch" | Kiểm tra lại callback URL trong GitHub OAuth App |
-| "401 Unauthorized" | Token hết hạn, logout và login lại |
-| "Error creating commits" | Tên repo không hợp lệ hoặc bị rate limit |
-| Rate limiting (429) | GitHub API: 5000 req/hour. Đợi hoặc giảm số commits |
+| Lỗi                      | Giải pháp                                           |
+| ------------------------ | --------------------------------------------------- |
+| "Configuration required" | Chưa set environment variables                      |
+| "Callback URL mismatch"  | Kiểm tra lại callback URL trong GitHub OAuth App    |
+| "401 Unauthorized"       | Token hết hạn, logout và login lại                  |
+| "Error creating commits" | Tên repo không hợp lệ hoặc bị rate limit            |
+| Rate limiting (429)      | GitHub API: 5000 req/hour. Đợi hoặc giảm số commits |
 
 ---
 
@@ -235,6 +240,4 @@ Nếu project này hữu ích, hãy cho 1 star! ⭐
 
 ---
 
-Made with ❤️ by Easy Commit Booster Team
-
-Made with ❤️ by Easy Commit Booster Team
+Made with ❤️ by crisphan
