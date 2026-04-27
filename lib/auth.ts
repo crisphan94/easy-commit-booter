@@ -25,7 +25,9 @@ export const authOptions: AuthOptions = {
     async session({ session, token }) {
       // Send properties to the client
       session.accessToken = token.accessToken as string
-      session.user.email = token.username as string
+      if (session.user) {
+        session.user.email = token.username as string
+      }
       return session
     },
   },
